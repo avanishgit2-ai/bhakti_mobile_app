@@ -1,0 +1,42 @@
+name: bhaktdarshan
+description: "Bhakti Image App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^0.13.6
+  path_provider: ^2.1.2
+  permission_handler: ^11.3.0
+  share_plus: ^9.0.0
+  url_launcher: ^6.2.5
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # 👇 ICON GENERATOR
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  # 👇 IMAGE ASSET
+  assets:
+    - assets/images/app_logo.png
+
+# 👇 ICON CONFIGURATION
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_logo.png"
+  adaptive_icon_background: "#000000"
